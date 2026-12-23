@@ -8,7 +8,7 @@
 | [ЛР 2](lab02) | Pandas и основы Python | 4: `y = cos(x1 + x2)` | `lab02.py`, `data.csv`, `data_filtered.csv`, рисунки, `Отчет_ЛР2.docx` |
 | [ЛР 3](lab03) | Линейная регрессия | 4: Combined Cycle Power Plant | `lab03.py`, `CCPP.csv`, `results/`, `Отчет_ЛР3.docx` |
 | [ЛР 4](lab04) | Основы нейронных сетей (Perceptron, MLPClassifier) | 4: Indoor User Movement Prediction from RSS data | `lab04.py`, `data/`, `features.csv`, `results/`, `Отчет_ЛР4.docx` |
-| [ЛР 5](lab05) | Кластеризация (KMeans, Ward, GMM, DBSCAN, Spectral, AffinityPropagation) | 22: Folio (листья 32 видов растений) | `lab05.py`, `leaf_features.py`, `data/images/`, `features.csv`, `results/`, `Отчет_ЛР5.docx` |
+| [ЛР 5](lab05) | Кластеризация (KMeans, Ward, GMM, DBSCAN, Spectral, AffinityPropagation) | 4: Folio (листья 32 видов растений) | `lab05.py`, `leaf_features.py`, `data/images/`, `features.csv`, `results/`, `Отчет_ЛР5.docx` |
 | [ЛР 6](lab06) | Свёрточные сети (Keras) | Fashion-MNIST (выбран самостоятельно: в задании список вариантов отсутствует) | `train.py`, `check.py`, `common.py`, `model/fashion_cnn.keras`, `results/`, `Отчет_ЛР6.docx` |
 | [Курсовая работа](kursovaya) | Система распознавания рукописных цифр: упрощённый аналог LeNet-5 на MNIST (тема №31) | тема 31 | `experiments.py`, `preprocess.py`, `models.py`, `recognize.py`, `app.py`, `tests/`, `results/`, `model/`, `Курсовая_работа_Фокин.docx` |
 
